@@ -1,347 +1,347 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"","24","test_order_overview_lists_every_selected_product[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_item_total_formatting","",""
-"Pin SD-001 to a product combination that reproduces it.
-
-    Marked strict, so if SauceDemo ever rounds the subtotal correctly this test
-    starts passing and the suite fails, telling us the defect is fixed and the
-    marker should be removed.
-    ","10565","test_item_total_is_formatted_as_currency_for_a_lossy_price_sum[chromium]","tests","2026-12-03","skipped","2026-12-03","","test_checkout_item_total_formatting","",""
+"","337","test_completed_order_empties_the_cart[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_completes_order_successfully","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","186","test_login_rejects_invalid_credentials[chromium-username_wrong_case]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"Prove the harness can actually detect a slow sign-in.
+    ","117","test_login_rejects_invalid_credentials[chromium-unknown_username]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","124","test_login_required_field_validation[chromium-both_empty]","tests","2026-12-04","passed","2026-12-04","","test_login_fields_validation","",""
+"Credentials must match exactly.
 
-    Comparing the two accounts in one browser session makes this a relative
-    measurement, so it stays meaningful on a loaded CI runner where an absolute
-    threshold would be flaky.
-    ","6404","test_performance_glitch_user_sign_in_is_measurably_slower[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_performance_budget","",""
-"Injection-style input is refused with the ordinary failure message.
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","163","test_login_rejects_invalid_credentials[chromium-password_padded]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"Credentials must match exactly.
 
-    Returning the same generic error for hostile input matters twice over: it
-    proves the payload was not interpreted, and it avoids telling an attacker
-    that their input was treated as special.
-    ","117","test_login_rejects_malicious_input[chromium-oversized_input]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","1294","test_logout_ends_the_session_and_blocks_the_inventory[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_logout_ends_session","",""
-"","238","test_product_can_be_removed_from_its_detail_page[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","1110","test_logout_ends_the_session_and_blocks_the_inventory[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_logout_ends_session","",""
-"Injection-style input is refused with the ordinary failure message.
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","283","test_login_rejects_invalid_credentials[firefox-password_padded]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"The site advertises six accounts; five of them must be able to sign in.
 
-    Returning the same generic error for hostile input matters twice over: it
-    proves the payload was not interpreted, and it avoids telling an attacker
-    that their input was treated as special.
-    ","413","test_login_rejects_malicious_input[firefox-oversized_input]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","382","test_inventory_is_not_reachable_without_logging_in[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_blocks_direct_inventory_access","",""
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","5467","test_accepted_users_reach_the_inventory[firefox-performance_glitch_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"","323","test_product_can_be_added_to_the_cart_from_its_detail_page[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","60","test_checkout_calculates_tax_and_payable_total[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_calculates_tax_and_total","",""
+"Credentials must match exactly.
+
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","450","test_login_rejects_invalid_credentials[firefox-both_invalid]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"Credentials must match exactly.
+
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","329","test_login_rejects_invalid_credentials[firefox-username_wrong_case]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","184","test_cart_removes_selected_product[firefox]","tests","2026-12-04","passed","2026-12-04","","test_cart_removes_selected_product","",""
+"A customer who backs out at the last step must not lose their basket.
+
+    Silently emptying the cart on cancel would cost the sale outright, which
+    makes this a revenue check rather than a navigation one.
+    ","139","test_cancel_from_the_order_overview_keeps_the_cart[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_cancel_abandons_the_order","",""
+"","139","test_login_required_field_validation[firefox-username_empty]","tests","2026-12-04","passed","2026-12-04","","test_login_fields_validation","",""
 "The catalogue is clean at the blocking gate.
 
     It was not: SD-007 pinned the unlabelled sort control as a strict xfail
     until SauceDemo labelled it. The strict marker reported the fix by failing,
     which is what it was there to do.
-    ","607","test_inventory_page_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
+    ","690","test_inventory_page_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"","1400","test_logout_ends_the_session_and_blocks_the_inventory[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_logout_ends_session","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","174","test_accepted_users_reach_the_inventory[chromium-problem_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"","182","test_login_required_field_validation[chromium-password_empty]","tests","2026-12-04","passed","2026-12-04","","test_login_fields_validation","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","327","test_accepted_users_reach_the_inventory[firefox-standard_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","280","test_accepted_users_reach_the_inventory[chromium-visual_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","474","test_login_rejects_invalid_credentials[firefox-unknown_username]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","200","test_locked_out_user_login[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_locked_out_user_login","",""
+    ","201","test_login_rejects_invalid_credentials[chromium-both_invalid]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","276","test_product_can_be_removed_from_its_detail_page[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","134","test_inventory_sorts_products_by_name[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_sorts_products_by_price","",""
+"Sign-in is the one screen nobody can route around.
+
+    Critical and serious findings fail; moderate structural findings are
+    attached to the report but do not block, because they do not stop anyone
+    completing the journey.
+    ","659","test_login_page_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"Credentials must match exactly.
+
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","258","test_login_rejects_invalid_credentials[firefox-password_wrong_case]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","324","test_accepted_users_reach_the_inventory[chromium-standard_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
 "The detail page is where a customer decides to buy.
 
     A price that disagrees with the catalogue listing is a pricing defect, so
     the price is compared against the known catalogue value rather than against
     whatever the previous screen happened to show.
-    ","258","test_product_detail_matches_the_catalogue_entry[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
+    ","221","test_product_detail_matches_the_catalogue_entry[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","216","test_inventory_sorts_products_by_price_low_to_high[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_sorts_products_by_price","",""
 "Assert the format, not only the arithmetic.
 
     An arithmetic check compares one number against another and passes happily
     on `$105.96000000000001`-style output whenever the selected products happen
     to sum cleanly. Checking the rendered string catches the presentation
     defect regardless of which products were chosen.
-    ","31","test_item_total_is_formatted_as_currency[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_item_total_formatting","",""
-"","134","test_locked_out_user_login[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_locked_out_user_login","",""
-"Injection-style input is refused with the ordinary failure message.
-
-    Returning the same generic error for hostile input matters twice over: it
-    proves the payload was not interpreted, and it avoids telling an attacker
-    that their input was treated as special.
-    ","356","test_login_rejects_malicious_input[firefox-script_injection]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","106","test_login_required_field_validation[chromium-username_empty]","tests","2026-12-03","passed","2026-12-03","","test_login_fields_validation","",""
-"","0","test_inventory_is_not_reachable_without_logging_in[webkit]","tests","2026-12-03","broken","2026-12-03","","test_login_blocks_direct_inventory_access","",""
-"The reset leaves the page contradicting itself.
-
-    The badge and the cart are cleared, but every button a customer can see
-    still offers to remove a product that is no longer in their cart. Marked
-    strict so a fix upstream is noticed rather than silently absorbed.
-    ","11101","test_reset_app_state_restores_the_add_to_cart_buttons[chromium]","tests","2026-12-03","skipped","2026-12-03","","test_inventory_state_management","",""
-"","172","test_checkout_calculates_tax_and_payable_total[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_calculates_tax_and_total","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","182","test_login_rejects_invalid_credentials[chromium-password_padded]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","222","test_accepted_users_reach_the_inventory[firefox-error_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"","545","test_inventory_is_not_reachable_without_logging_in[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_blocks_direct_inventory_access","",""
-"The reset leaves the page contradicting itself.
-
-    The badge and the cart are cleared, but every button a customer can see
-    still offers to remove a product that is no longer in their cart. Marked
-    strict so a fix upstream is noticed rather than silently absorbed.
-    ","11306","test_reset_app_state_restores_the_add_to_cart_buttons[firefox]","tests","2026-12-03","skipped","2026-12-03","","test_inventory_state_management","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","150","test_login_rejects_invalid_credentials[chromium-both_invalid]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","131","test_accepted_users_reach_the_inventory[chromium-problem_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"","536","test_cart_page_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","298","test_accepted_users_reach_the_inventory[firefox-standard_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"Injection-style input is refused with the ordinary failure message.
-
-    Returning the same generic error for hostile input matters twice over: it
-    proves the payload was not interpreted, and it avoids telling an attacker
-    that their input was treated as special.
-    ","175","test_login_rejects_malicious_input[firefox-sql_injection_attempt]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"The catalogue is clean at the blocking gate.
-
-    It was not: SD-007 pinned the unlabelled sort control as a strict xfail
-    until SauceDemo labelled it. The strict marker reported the fix by failing,
-    which is what it was there to do.
-    ","931","test_inventory_page_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","831","test_accepted_users_reach_the_inventory[firefox-problem_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"","368","test_product_can_be_added_to_the_cart_from_its_detail_page[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","68","test_cancel_from_customer_information_returns_to_the_cart[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_cancel_abandons_the_order","",""
-"","109","test_cart_retains_multiple_products[firefox]","tests","2026-12-03","passed","2026-12-03","","test_cart_retains_multiple_products","",""
-"","115","test_standard_user_signs_in_within_budget[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_performance_budget","",""
-"Signing out must survive the browser Back button.
-
-    A cached authenticated page served after logout is a genuine session
-    weakness, and Back is the way a real user would stumble into it.
-    ","1077","test_browser_back_does_not_restore_a_signed_out_session[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_session_security","",""
-"","163","test_checkout_calculates_item_total_for_selected_products[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_calculates_item_total_for_selected_products","",""
-"","204","test_inventory_sorts_products_by_price_low_to_high[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_sorts_products_by_price","",""
-"","108","test_login_page_lists_every_accepted_account[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"","307","test_checkout_validates_required_customer_information[firefox-missing_first_name]","tests","2026-12-03","passed","2026-12-03","","test_checkout_validates_required_customer_information","",""
-"Injection-style input is refused with the ordinary failure message.
-
-    Returning the same generic error for hostile input matters twice over: it
-    proves the payload was not interpreted, and it avoids telling an attacker
-    that their input was treated as special.
-    ","143","test_login_rejects_malicious_input[chromium-sql_injection_attempt]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","227","test_login_required_field_validation[firefox-both_empty]","tests","2026-12-03","passed","2026-12-03","","test_login_fields_validation","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","308","test_accepted_users_reach_the_inventory[chromium-standard_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","290","test_login_rejects_invalid_credentials[chromium-password_wrong_case]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","0","test_cart_retains_multiple_products[webkit]","tests","2026-12-03","broken","2026-12-03","","test_cart_retains_multiple_products","",""
-"","93","test_login_page_lists_every_accepted_account[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
+    ","17","test_item_total_is_formatted_as_currency[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_item_total_formatting","",""
+"The catalogue's own Remove button is a separate control from the cart's.","329","test_product_can_be_removed_without_opening_the_cart[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_state_management","",""
+"","0","test_cart_retains_multiple_products[webkit]","tests","2026-12-04","broken","2026-12-04","","test_cart_retains_multiple_products","",""
+"","129","test_inventory_sorts_products_by_price_high_to_low[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_sorts_products_by_price","",""
+"","289","test_completed_order_empties_the_cart[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_completes_order_successfully","",""
+"","80","test_cart_retains_multiple_products[firefox]","tests","2026-12-04","passed","2026-12-04","","test_cart_retains_multiple_products","",""
 "Sign-in is the one screen nobody can route around.
 
     Critical and serious findings fail; moderate structural findings are
     attached to the report but do not block, because they do not stop anyone
     completing the journey.
-    ","710","test_login_page_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
-"","88","test_cart_continue_shopping_keeps_selected_products[chromium]","tests","2026-12-03","passed","2026-12-03","","test_cart_continue_shopping_returns_to_inventory","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","228","test_accepted_users_reach_the_inventory[chromium-visual_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
+    ","501","test_login_page_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","187","test_login_rejects_invalid_credentials[chromium-password_off_by_one]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","235","test_error_state_is_cleared_on_a_fresh_visit[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"","431","test_cart_page_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
-"","184","test_cart_removes_selected_product[firefox]","tests","2026-12-03","passed","2026-12-03","","test_cart_removes_selected_product","",""
-"Injection-style input is refused with the ordinary failure message.
-
-    Returning the same generic error for hostile input matters twice over: it
-    proves the payload was not interpreted, and it avoids telling an attacker
-    that their input was treated as special.
-    ","234","test_login_rejects_malicious_input[chromium-script_injection]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","162","test_checkout_validates_required_customer_information[chromium-missing_postal_code]","tests","2026-12-03","passed","2026-12-03","","test_checkout_validates_required_customer_information","",""
-"","55","test_password_is_masked[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"","0","test_successful_login_with_standard_user[webkit]","tests","2026-12-03","broken","2026-12-03","","test_login","",""
-"Sign-in is the one screen nobody can route around.
-
-    Critical and serious findings fail; moderate structural findings are
-    attached to the report but do not block, because they do not stop anyone
-    completing the journey.
-    ","1019","test_login_page_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
-"","479","test_checkout_validates_required_customer_information[firefox-missing_last_name]","tests","2026-12-03","passed","2026-12-03","","test_checkout_validates_required_customer_information","",""
-"","95","test_checkout_calculates_item_total_for_selected_products[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_calculates_item_total_for_selected_products","",""
-"","279","test_inventory_sorts_products_by_price_high_to_low[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_sorts_products_by_price","",""
-"","423","test_reset_app_state_empties_the_cart[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_state_management","",""
-"The detail page is where a customer decides to buy.
-
-    A price that disagrees with the catalogue listing is a pricing defect, so
-    the price is compared against the known catalogue value rather than against
-    whatever the previous screen happened to show.
-    ","139","test_product_detail_matches_the_catalogue_entry[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","118","test_inventory_sorts_products_by_name[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_sorts_products_by_price","",""
-"","525","test_back_to_products_returns_to_the_catalogue_with_the_cart_intact[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","193","test_standard_user_signs_in_within_budget[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_performance_budget","",""
-"","402","test_checkout_information_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","243","test_login_rejects_invalid_credentials[chromium-wrong_password]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","237","test_back_to_products_returns_to_the_catalogue_with_the_cart_intact[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","131","test_cancel_from_customer_information_returns_to_the_cart[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_cancel_abandons_the_order","",""
-"","361","test_login_required_field_validation[firefox-password_empty]","tests","2026-12-03","passed","2026-12-03","","test_login_fields_validation","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","353","test_login_rejects_invalid_credentials[firefox-password_padded]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","46","test_password_is_masked[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","5484","test_accepted_users_reach_the_inventory[firefox-performance_glitch_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","524","test_accepted_users_reach_the_inventory[firefox-visual_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","122","test_login_rejects_invalid_credentials[chromium-unknown_username]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","244","test_checkout_validates_required_customer_information[firefox-missing_postal_code]","tests","2026-12-03","passed","2026-12-03","","test_checkout_validates_required_customer_information","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","389","test_login_rejects_invalid_credentials[firefox-password_off_by_one]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","100","test_inventory_sorts_products_by_price_high_to_low[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_sorts_products_by_price","",""
-"Signing out must survive the browser Back button.
-
-    A cached authenticated page served after logout is a genuine session
-    weakness, and Back is the way a real user would stumble into it.
-    ","10977","test_browser_back_does_not_restore_a_signed_out_session[chromium]","tests","2026-12-03","failed","2026-12-03","","test_login_session_security","",""
-"","267","test_successful_login_with_standard_user[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login","",""
-"","1136","test_reset_app_state_empties_the_cart[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_state_management","",""
-"","138","test_inventory_sorts_products_by_price_low_to_high[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_sorts_products_by_price","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","230","test_accepted_users_reach_the_inventory[chromium-error_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
-"","367","test_error_state_is_cleared_on_a_fresh_visit[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"The catalogue's own Remove button is a separate control from the cart's.","346","test_product_can_be_removed_without_opening_the_cart[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_state_management","",""
-"Credentials must match exactly.
-
-    Case differences and surrounding whitespace are covered here because a
-    permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","405","test_login_rejects_invalid_credentials[firefox-wrong_password]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"Prove the harness can actually detect a slow sign-in.
-
-    Comparing the two accounts in one browser session makes this a relative
-    measurement, so it stays meaningful on a loaded CI runner where an absolute
-    threshold would be flaky.
-    ","1182","test_performance_glitch_user_sign_in_is_measurably_slower[chromium]","tests","2026-12-03","failed","2026-12-03","","test_login_performance_budget","",""
-"","438","test_successful_login_with_standard_user[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login","",""
-"A user who mistypes a password must be able to recover in place.","492","test_error_can_be_dismissed_and_login_retried[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"The site advertises six accounts; five of them must be able to sign in.
-
-    Each behaves differently once signed in, so this covers the authentication
-    boundary only: credentials are accepted and the catalogue is reachable.
-    ","5218","test_accepted_users_reach_the_inventory[chromium-performance_glitch_user]","tests","2026-12-03","passed","2026-12-03","","test_login_accepted_users_can_sign_in","",""
+    ","283","test_login_rejects_invalid_credentials[chromium-wrong_password]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","424","test_cart_page_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"","300","test_checkout_validates_required_customer_information[firefox-missing_postal_code]","tests","2026-12-04","passed","2026-12-04","","test_checkout_validates_required_customer_information","",""
+"","468","test_cart_page_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"","233","test_checkout_validates_required_customer_information[firefox-missing_first_name]","tests","2026-12-04","passed","2026-12-04","","test_checkout_validates_required_customer_information","",""
 "Pin SD-001 to a product combination that reproduces it.
 
     Marked strict, so if SauceDemo ever rounds the subtotal correctly this test
     starts passing and the suite fails, telling us the defect is fixed and the
     marker should be removed.
-    ","11026","test_item_total_is_formatted_as_currency_for_a_lossy_price_sum[firefox]","tests","2026-12-03","skipped","2026-12-03","","test_checkout_item_total_formatting","",""
-"","129","test_checkout_completes_order_successfully[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_completes_order_successfully","",""
+    ","10553","test_item_total_is_formatted_as_currency_for_a_lossy_price_sum[chromium]","tests","2026-12-04","skipped","2026-12-04","","test_checkout_item_total_formatting","",""
+"","26","test_order_overview_lists_every_selected_product[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_item_total_formatting","",""
+"","597","test_inventory_is_not_reachable_without_logging_in[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_blocks_direct_inventory_access","",""
+"","1179","test_reset_app_state_empties_the_cart[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_state_management","",""
+"","62","test_cart_retains_multiple_products[chromium]","tests","2026-12-04","passed","2026-12-04","","test_cart_retains_multiple_products","",""
+"Pin SD-001 to a product combination that reproduces it.
+
+    Marked strict, so if SauceDemo ever rounds the subtotal correctly this test
+    starts passing and the suite fails, telling us the defect is fixed and the
+    marker should be removed.
+    ","11177","test_item_total_is_formatted_as_currency_for_a_lossy_price_sum[firefox]","tests","2026-12-04","skipped","2026-12-04","","test_checkout_item_total_formatting","",""
+"Signing out must survive the browser Back button.
+
+    A cached authenticated page served after logout is a genuine session
+    weakness, and Back is the way a real user would stumble into it.
+    ","10962","test_browser_back_does_not_restore_a_signed_out_session[chromium]","tests","2026-12-04","failed","2026-12-04","","test_login_session_security","",""
+"","812","test_checkout_validates_required_customer_information[firefox-missing_last_name]","tests","2026-12-04","passed","2026-12-04","","test_checkout_validates_required_customer_information","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","202","test_accepted_users_reach_the_inventory[firefox-problem_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"The detail page is where a customer decides to buy.
+
+    A price that disagrees with the catalogue listing is a pricing defect, so
+    the price is compared against the known catalogue value rather than against
+    whatever the previous screen happened to show.
+    ","292","test_product_detail_matches_the_catalogue_entry[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","101","test_standard_user_signs_in_within_budget[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_performance_budget","",""
+"The reset leaves the page contradicting itself.
+
+    The badge and the cart are cleared, but every button a customer can see
+    still offers to remove a product that is no longer in their cart. Marked
+    strict so a fix upstream is noticed rather than silently absorbed.
+    ","11213","test_reset_app_state_restores_the_add_to_cart_buttons[firefox]","tests","2026-12-04","skipped","2026-12-04","","test_inventory_state_management","",""
+"","272","test_successful_login_with_standard_user[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login","",""
+"","527","test_successful_login_with_standard_user[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login","",""
+"","312","test_error_state_is_cleared_on_a_fresh_visit[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"","428","test_login_required_field_validation[firefox-password_empty]","tests","2026-12-04","passed","2026-12-04","","test_login_fields_validation","",""
+"","175","test_login_required_field_validation[chromium-username_empty]","tests","2026-12-04","passed","2026-12-04","","test_login_fields_validation","",""
+"","148","test_inventory_sorts_products_by_price_low_to_high[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_sorts_products_by_price","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","462","test_login_rejects_invalid_credentials[firefox-username_wrong_case]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","316","test_completed_order_empties_the_cart[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_completes_order_successfully","",""
-"The catalogue's own Remove button is a separate control from the cart's.","232","test_product_can_be_removed_without_opening_the_cart[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_state_management","",""
-"","210","test_login_can_be_submitted_with_the_enter_key[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"","17","test_order_overview_lists_every_selected_product[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_item_total_formatting","",""
-"","207","test_inventory_sorts_products_by_name[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_sorts_products_by_price","",""
-"A customer who backs out at the last step must not lose their basket.
+    ","215","test_login_rejects_invalid_credentials[chromium-password_off_by_one]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","378","test_checkout_information_has_no_blocking_accessibility_violations[firefox]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"","1126","test_logout_ends_the_session_and_blocks_the_inventory[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_logout_ends_session","",""
+"","173","test_login_required_field_validation[firefox-both_empty]","tests","2026-12-04","passed","2026-12-04","","test_login_fields_validation","",""
+"","114","test_checkout_calculates_item_total_for_selected_products[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_calculates_item_total_for_selected_products","",""
+"","1373","test_reset_app_state_empties_the_cart[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_state_management","",""
+"","161","test_locked_out_user_login[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_locked_out_user_login","",""
+"","93","test_cancel_from_customer_information_returns_to_the_cart[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_cancel_abandons_the_order","",""
+"","117","test_cancel_from_customer_information_returns_to_the_cart[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_cancel_abandons_the_order","",""
+"Injection-style input is refused with the ordinary failure message.
 
-    Silently emptying the cart on cancel would cost the sale outright, which
-    makes this a revenue check rather than a navigation one.
-    ","126","test_cancel_from_the_order_overview_keeps_the_cart[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_cancel_abandons_the_order","",""
-"","163","test_checkout_validates_required_customer_information[chromium-missing_last_name]","tests","2026-12-03","passed","2026-12-03","","test_checkout_validates_required_customer_information","",""
-"","151","test_cart_removes_selected_product[chromium]","tests","2026-12-03","passed","2026-12-03","","test_cart_removes_selected_product","",""
-"","131","test_cart_continue_shopping_keeps_selected_products[firefox]","tests","2026-12-03","passed","2026-12-03","","test_cart_continue_shopping_returns_to_inventory","",""
-"","172","test_checkout_completes_order_successfully[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_completes_order_successfully","",""
-"","278","test_login_required_field_validation[firefox-username_empty]","tests","2026-12-03","passed","2026-12-03","","test_login_fields_validation","",""
-"A user who mistypes a password must be able to recover in place.","370","test_error_can_be_dismissed_and_login_retried[chromium]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
-"A customer who backs out at the last step must not lose their basket.
-
-    Silently emptying the cart on cancel would cost the sale outright, which
-    makes this a revenue check rather than a navigation one.
-    ","142","test_cancel_from_the_order_overview_keeps_the_cart[firefox]","tests","2026-12-03","passed","2026-12-03","","test_checkout_cancel_abandons_the_order","",""
-"","246","test_product_can_be_added_to_the_cart_from_its_detail_page[chromium]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","0","test_checkout_completes_order_successfully[webkit]","tests","2026-12-03","broken","2026-12-03","","test_checkout_completes_order_successfully","",""
-"","463","test_checkout_information_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-03","passed","2026-12-03","","test_accessibility","",""
+    Returning the same generic error for hostile input matters twice over: it
+    proves the payload was not interpreted, and it avoids telling an attacker
+    that their input was treated as special.
+    ","98","test_login_rejects_malicious_input[chromium-oversized_input]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","281","test_back_to_products_returns_to_the_catalogue_with_the_cart_intact[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","231","test_error_state_is_cleared_on_a_fresh_visit[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"","182","test_standard_user_signs_in_within_budget[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_performance_budget","",""
+"","216","test_checkout_validates_required_customer_information[chromium-missing_first_name]","tests","2026-12-04","passed","2026-12-04","","test_checkout_validates_required_customer_information","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","486","test_login_rejects_invalid_credentials[firefox-both_invalid]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
+    ","220","test_login_rejects_invalid_credentials[chromium-username_wrong_case]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"The catalogue is clean at the blocking gate.
+
+    It was not: SD-007 pinned the unlabelled sort control as a strict xfail
+    until SauceDemo labelled it. The strict marker reported the fix by failing,
+    which is what it was there to do.
+    ","673","test_inventory_page_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"","191","test_checkout_validates_required_customer_information[chromium-missing_last_name]","tests","2026-12-04","passed","2026-12-04","","test_checkout_validates_required_customer_information","",""
+"","126","test_inventory_sorts_products_by_name[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_sorts_products_by_price","",""
+"","0","test_checkout_completes_order_successfully[webkit]","tests","2026-12-04","broken","2026-12-04","","test_checkout_completes_order_successfully","",""
 "Assert the format, not only the arithmetic.
 
     An arithmetic check compares one number against another and passes happily
     on `$105.96000000000001`-style output whenever the selected products happen
     to sum cleanly. Checking the rendered string catches the presentation
     defect regardless of which products were chosen.
-    ","28","test_item_total_is_formatted_as_currency[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_item_total_formatting","",""
-"","340","test_login_can_be_submitted_with_the_enter_key[firefox]","tests","2026-12-03","passed","2026-12-03","","test_login_error_handling","",""
+    ","21","test_item_total_is_formatted_as_currency[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_item_total_formatting","",""
+"Prove the harness can actually detect a slow sign-in.
+
+    Comparing the two accounts in one browser session makes this a relative
+    measurement, so it stays meaningful on a loaded CI runner where an absolute
+    threshold would be flaky.
+    ","6396","test_performance_glitch_user_sign_in_is_measurably_slower[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_performance_budget","",""
+"","438","test_checkout_information_has_no_blocking_accessibility_violations[chromium]","tests","2026-12-04","passed","2026-12-04","","test_accessibility","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","468","test_accepted_users_reach_the_inventory[firefox-visual_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"A user who mistypes a password must be able to recover in place.","311","test_error_can_be_dismissed_and_login_retried[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"","131","test_checkout_completes_order_successfully[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_completes_order_successfully","",""
+"","615","test_back_to_products_returns_to_the_catalogue_with_the_cart_intact[firefox]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","152","test_cart_removes_selected_product[chromium]","tests","2026-12-04","passed","2026-12-04","","test_cart_removes_selected_product","",""
+"Injection-style input is refused with the ordinary failure message.
+
+    Returning the same generic error for hostile input matters twice over: it
+    proves the payload was not interpreted, and it avoids telling an attacker
+    that their input was treated as special.
+    ","134","test_login_rejects_malicious_input[firefox-oversized_input]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","84","test_login_page_lists_every_accepted_account[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"","443","test_inventory_is_not_reachable_without_logging_in[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_blocks_direct_inventory_access","",""
+"A user who mistypes a password must be able to recover in place.","624","test_error_can_be_dismissed_and_login_retried[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","328","test_accepted_users_reach_the_inventory[chromium-error_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"The catalogue's own Remove button is a separate control from the cart's.","190","test_product_can_be_removed_without_opening_the_cart[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_state_management","",""
+"A customer who backs out at the last step must not lose their basket.
+
+    Silently emptying the cart on cancel would cost the sale outright, which
+    makes this a revenue check rather than a navigation one.
+    ","183","test_cancel_from_the_order_overview_keeps_the_cart[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_cancel_abandons_the_order","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","247","test_login_rejects_invalid_credentials[chromium-username_padded]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","62","test_checkout_calculates_tax_and_payable_total[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_calculates_tax_and_total","",""
+    ","208","test_login_rejects_invalid_credentials[chromium-username_padded]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","165","test_login_page_lists_every_accepted_account[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"Injection-style input is refused with the ordinary failure message.
+
+    Returning the same generic error for hostile input matters twice over: it
+    proves the payload was not interpreted, and it avoids telling an attacker
+    that their input was treated as special.
+    ","99","test_login_rejects_malicious_input[chromium-sql_injection_attempt]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","241","test_product_can_be_added_to_the_cart_from_its_detail_page[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","209","test_checkout_validates_required_customer_information[chromium-missing_postal_code]","tests","2026-12-04","passed","2026-12-04","","test_checkout_validates_required_customer_information","",""
+"","159","test_checkout_completes_order_successfully[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_completes_order_successfully","",""
+"Injection-style input is refused with the ordinary failure message.
+
+    Returning the same generic error for hostile input matters twice over: it
+    proves the payload was not interpreted, and it avoids telling an attacker
+    that their input was treated as special.
+    ","227","test_login_rejects_malicious_input[firefox-sql_injection_attempt]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","49","test_password_is_masked[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","337","test_login_rejects_invalid_credentials[firefox-password_wrong_case]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","178","test_checkout_validates_required_customer_information[chromium-missing_first_name]","tests","2026-12-03","passed","2026-12-03","","test_checkout_validates_required_customer_information","",""
-"","144","test_login_required_field_validation[chromium-both_empty]","tests","2026-12-03","passed","2026-12-03","","test_login_fields_validation","",""
+    ","285","test_login_rejects_invalid_credentials[firefox-username_padded]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","5220","test_accepted_users_reach_the_inventory[chromium-performance_glitch_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
 "Credentials must match exactly.
 
     Case differences and surrounding whitespace are covered here because a
     permissive comparison is a real authentication weakness, not a cosmetic one.
-    ","305","test_login_rejects_invalid_credentials[firefox-username_padded]","tests","2026-12-03","passed","2026-12-03","","test_login_rejected_invalid_credentials","",""
-"","120","test_cart_retains_multiple_products[chromium]","tests","2026-12-03","passed","2026-12-03","","test_cart_retains_multiple_products","",""
-"","171","test_completed_order_empties_the_cart[chromium]","tests","2026-12-03","passed","2026-12-03","","test_checkout_completes_order_successfully","",""
-"","464","test_product_can_be_removed_from_its_detail_page[firefox]","tests","2026-12-03","passed","2026-12-03","","test_inventory_product_detail_page","",""
-"","173","test_login_required_field_validation[chromium-password_empty]","tests","2026-12-03","passed","2026-12-03","","test_login_fields_validation","",""
+    ","171","test_login_rejects_invalid_credentials[firefox-wrong_password]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","40","test_order_overview_lists_every_selected_product[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_item_total_formatting","",""
+"The site advertises six accounts; five of them must be able to sign in.
+
+    Each behaves differently once signed in, so this covers the authentication
+    boundary only: credentials are accepted and the catalogue is reachable.
+    ","376","test_accepted_users_reach_the_inventory[firefox-error_user]","tests","2026-12-04","passed","2026-12-04","","test_login_accepted_users_can_sign_in","",""
+"Credentials must match exactly.
+
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","155","test_login_rejects_invalid_credentials[firefox-unknown_username]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","287","test_login_can_be_submitted_with_the_enter_key[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"","95","test_checkout_calculates_item_total_for_selected_products[chromium]","tests","2026-12-04","passed","2026-12-04","","test_checkout_calculates_item_total_for_selected_products","",""
+"Credentials must match exactly.
+
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","306","test_login_rejects_invalid_credentials[firefox-password_off_by_one]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","141","test_locked_out_user_login[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_locked_out_user_login","",""
+"Injection-style input is refused with the ordinary failure message.
+
+    Returning the same generic error for hostile input matters twice over: it
+    proves the payload was not interpreted, and it avoids telling an attacker
+    that their input was treated as special.
+    ","229","test_login_rejects_malicious_input[chromium-script_injection]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","130","test_cart_continue_shopping_keeps_selected_products[firefox]","tests","2026-12-04","passed","2026-12-04","","test_cart_continue_shopping_returns_to_inventory","",""
+"The reset leaves the page contradicting itself.
+
+    The badge and the cart are cleared, but every button a customer can see
+    still offers to remove a product that is no longer in their cart. Marked
+    strict so a fix upstream is noticed rather than silently absorbed.
+    ","11053","test_reset_app_state_restores_the_add_to_cart_buttons[chromium]","tests","2026-12-04","skipped","2026-12-04","","test_inventory_state_management","",""
+"Injection-style input is refused with the ordinary failure message.
+
+    Returning the same generic error for hostile input matters twice over: it
+    proves the payload was not interpreted, and it avoids telling an attacker
+    that their input was treated as special.
+    ","166","test_login_rejects_malicious_input[firefox-script_injection]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"Prove the harness can actually detect a slow sign-in.
+
+    Comparing the two accounts in one browser session makes this a relative
+    measurement, so it stays meaningful on a loaded CI runner where an absolute
+    threshold would be flaky.
+    ","1172","test_performance_glitch_user_sign_in_is_measurably_slower[chromium]","tests","2026-12-04","failed","2026-12-04","","test_login_performance_budget","",""
+"","338","test_login_can_be_submitted_with_the_enter_key[chromium]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"Credentials must match exactly.
+
+    Case differences and surrounding whitespace are covered here because a
+    permissive comparison is a real authentication weakness, not a cosmetic one.
+    ","174","test_login_rejects_invalid_credentials[chromium-password_wrong_case]","tests","2026-12-04","passed","2026-12-04","","test_login_rejected_invalid_credentials","",""
+"","70","test_checkout_calculates_tax_and_payable_total[firefox]","tests","2026-12-04","passed","2026-12-04","","test_checkout_calculates_tax_and_total","",""
+"","74","test_password_is_masked[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_error_handling","",""
+"","0","test_successful_login_with_standard_user[webkit]","tests","2026-12-04","broken","2026-12-04","","test_login","",""
+"","0","test_inventory_is_not_reachable_without_logging_in[webkit]","tests","2026-12-04","broken","2026-12-04","","test_login_blocks_direct_inventory_access","",""
+"Signing out must survive the browser Back button.
+
+    A cached authenticated page served after logout is a genuine session
+    weakness, and Back is the way a real user would stumble into it.
+    ","1066","test_browser_back_does_not_restore_a_signed_out_session[firefox]","tests","2026-12-04","passed","2026-12-04","","test_login_session_security","",""
+"","271","test_product_can_be_removed_from_its_detail_page[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_product_detail_page","",""
+"","115","test_inventory_sorts_products_by_price_high_to_low[chromium]","tests","2026-12-04","passed","2026-12-04","","test_inventory_sorts_products_by_price","",""
+"","120","test_cart_continue_shopping_keeps_selected_products[chromium]","tests","2026-12-04","passed","2026-12-04","","test_cart_continue_shopping_returns_to_inventory","",""
